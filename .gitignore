@@ -1,0 +1,12 @@
+# Credentials and Environment files
+.env
+
+# Python compilation directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system noise files
+.DS_Store
+Thumbs.db
